@@ -171,7 +171,7 @@ equipamento = {
 
 #### Opção B - Algoritmo de classificação
 
-![Fluxograma de classificação](images/fluxograma_classificacao.png)
+![Fluxograma de classificação](images/fluxograma_classificacao.png.PNG)
 
 - **Variáveis de entrada:** alarmes (A), disponibilidade (D), dias desde a manutenção (M), idade (I).
 - **Regras de decisão:** IS >= 70 → **normal**; 40 <= IS < 70 → **atenção**; IS < 40 → **crítica**.
@@ -257,7 +257,7 @@ A regressão linear simples ajusta uma reta `y = a + b x` aos pontos observados.
 
 Resultado do ajuste: `y = 85,33 - 3,29 x`.
 
-![Tendência do índice do PMV](images/tendencia_pmv.png)
+![Tendência do índice do PMV](images/tendencia_pmv.png.PNG)
 
 **Interpretação:** o índice cai cerca de 3,3 pontos por semana. Mantida a tendência, o índice estaria perto de 52 na semana 10 e atingiria o limite crítico (40) por volta da semana 14. Isso permite programar a manutenção **antes** de a falha acontecer, que é a essência da manutenção preditiva. Esta projeção é uma estimativa simples e deve ser usada com cautela, pois a degradação real pode não ser linear.
 
@@ -282,7 +282,7 @@ Resultado do ajuste: `y = 85,33 - 3,29 x`.
 
 ## 6. Diagrama da arquitetura do CMA
 
-![Arquitetura do CMA](images/arquitetura_cma.png)
+![Arquitetura do CMA](images/arquitetura_cma.png.PNG)
 
 **Fluxo de informações:**
 1. **Recebimento:** os dados vêm das fontes (equipamentos e planilhas) e são lidos e validados.
